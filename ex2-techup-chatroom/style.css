@@ -1,1 +1,119 @@
-/* Start coding here */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Sarabun", system-ui, -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  background-color: #ffffff;
+}
+
+.chatroom {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.chat-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 48px;
+  background-color: #7a7a7a;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+}
+
+.chat-header h1 {
+  font-size: 16px;
+  color: #ffffff;
+  font-weight: 400;
+}
+
+.chat-body {
+  position: absolute;
+  top: 0px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.chat-column {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+}
+
+.chat-left {
+  left: 8px;
+}
+
+.chat-right {
+  right: 8px;
+}
+
+.chat-bubble {
+  position: relative;
+  min-width: 120px;
+  max-width: 260px;
+  border-radius: 999px;
+  padding: 6px 18px;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.chat-bubble.left {
+  background-color: #7a7a7a;
+  color: #ffffff;
+}
+
+.chat-bubble.right {
+  justify-content: flex-start;
+}
+
+.chat-bubble.right.primary {
+  background-color: #00b025;
+  color: #ffffff;
+}
+
+.chat-bubble.right.secondary {
+  background-color: #e4e4e4;
+  color: #333333;
+}
+
+.chat-right .chat-bubble:nth-child(1) {
+  margin-top: 0;
+}
+
+.chat-left .chat-bubble:nth-child(1) {
+  margin-top: 0;
+}
+
+.chat-left {
+  top: 225px;
+}
+
+.chat-right {
+  top: 75px;
+}
+
+.seen-dot {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  top: -4px;
+  right: 0px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  font-size: 10px;
+  background-color: #b3b3b3b3;
+}
