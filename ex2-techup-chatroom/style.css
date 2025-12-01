@@ -117,3 +117,8 @@ body {
   font-size: 10px;
   background-color: #b3b3b3b3;
 }
+
+.seen-dot:hover {
+  background-color: #919191c4;
+  cursor: pointer;
+}
