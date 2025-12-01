@@ -1,20 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <script
+      src="https://kit.fontawesome.com/bf7220ad33.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sarabun&display=swap"
+      rel="stylesheet"
+    />
+    <title>Positioned Layout Exercise 2 TechUp Chatroom</title>
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="./style.css" />
-  <script src="https://kit.fontawesome.com/bf7220ad33.js" crossorigin="anonymous"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sarabun&display=swap" rel="stylesheet">
-  <title>Positioned Layout Exercise 2 TechUp Chatroom</title>
-</head>
+  <body>
+    <div class="chatroom">
+      <header class="chat-header">
+        <h1>Techup Chatroom</h1>
+      </header>
 
-<body>
-  <!-- Start coding here -->
-</body>
+      <main class="chat-body">
+        <section class="chat-column chat-left">
+          <div class="chat-bubble left">
+            <span>😍</span>
+          </div>
+          <div class="chat-bubble left">
+            <span>🔥</span>
+          </div>
+        </section>
 
+        <section class="chat-column chat-right">
+          <div class="chat-bubble right primary">
+            <span>สวัสดีค่า</span>
+          </div>
+          <div class="chat-bubble right secondary">
+            <span>Coding สนุกจังเลย</span>
+            <span class="seen-dot">x</span>
+          </div>
+          <div class="chat-bubble right primary">
+            <span>😊😍</span>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
 </html>
