@@ -1,1 +1,118 @@
+body {
+  margin: 0;
+  font-family: "Sarabun", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background-color: #ffffff;
+}
+
+.chatroom {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.chat-header {
+  background-color: #777777;
+  color: #ffffff;
+  padding: 8px 12px;
+  font-size: 18px;
+}
+
+.chat-body {
+  padding: 32px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.chat-body-stack {
+  flex-direction: column;
+  gap: 24px;
+}
+
+.chat-body-stack .right-messages {
+  order: -1;
+  align-self: flex-end;
+}
+
+/* Left side messages */
+.left-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.left-bubble {
+  background-color: #777777;
+  color: #ffffff;
+  min-width: 120px;
+  padding: 6px 16px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+
+}
+
+/* Right side messages */
+.right-messages {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.chat-bubble {
+  padding: 8px 18px;
+  border-radius: 16px;
+  font-size: 16px;
+  max-width: 260px;
+}
+
+.bubble-green {
+  background-color: #08b907;
+  color: #ffffff;
+  position: relative; /* for tail positioning */
+}
+
+.bubble-grey {
+  background-color: #f1f1f1;
+  color: #555555;
+  position: relative; /* for close button positioning */
+}
+
+/* Tail for green bubbles using positioned layout */
+.bubble-green::after {
+  content: "";
+  position: absolute;
+  right: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #08b907;
+}
+
+/* Close (x) button positioned on top of grey bubble */
+.close-btn {
+  position: absolute;
+  right: -5px;
+  top: -5px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: none;
+  background-color: #aaaaaa;
+  color: #ffffff;
+  font-size: 12px;
+  cursor: default;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.emoji-right {
+  font-size: 18px;
+}
+
 /* Start coding here */

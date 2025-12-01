@@ -1,5 +1,51 @@
 body {
   font-family: "Kanit";
+  margin: 0;
+  padding: 0;
 }
 
 /* Start coding here */
+.container {
+  width: 100vw;
+  height: 100vh;
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.main-image {
+  display: block;
+  max-width: 100%;
+  max-height: 100vh;
+  object-fit: contain;
+}
+
+.bottom-banner {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #2a2a2a;
+  color: #ffffff;
+  padding: 12px 25px;
+  font-size: 18px;
+  white-space: nowrap;
+  font-weight: 400;
+}
+
+.top-right-box {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #a0a0a0;
+  color: #ffffff;
+  padding: 8px 15px;
+  font-size: 16px;
+  font-weight: 400;
+}
