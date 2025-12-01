@@ -1,5 +1,41 @@
-body {
-  font-family: "Kanit";
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
 }
 
-/* Start coding here */
+body {
+  font-family: "Kanit";
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  display: flex;
+}
+
+.shop-card {
+  border: white solid 4px;
+  color: white;
+  position: relative;
+}
+
+.shop-name {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  height: 25%;
+  position: absolute;
+  bottom: 0px;
+  left: 0px;
+  padding: 2px 5px;
+  background-image: linear-gradient(transparent,black);
+}
+
+.shop-location {
+  position: absolute;
+  top: 32px;
+  right: 0px;
+  padding: 4px 16px;
+  font-size: 24px;
+  background-color: #00000080;
+}
